@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Programa de Embajadores Ruiloba /////// – España</title>
+  <meta name="description" content="Programa de Embajadores Ruiloba – España. Una comunidad que comparte valores y visión para impulsar la adopción del proyecto en España." />
+  <meta name="theme-color" content="#0B1220" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Programa de Embajadores Ruiloba – España" />
+  <meta property="og:description" content="Invertir cobra sentido cuando formas parte de una comunidad que comparte tus valores y visión." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#070B14;
+      --panel:#0B1220;
+      --panel2:#0E1830;
+      --text:#E9EEF7;
+      --muted:#A9B6CF;
+      --brand:#7C5CFF;
+      --brand2:#23D5AB;
+      --stroke:rgba(255,255,255,.08);
+      --shadow: 0 20px 60px rgba(0,0,0,.45);
+      --radius:18px;
+      --radius2:26px;
+      --max:1120px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(1000px 600px at 20% 0%, rgba(124,92,255,.22), transparent 60%),
+        radial-gradient(900px 550px at 90% 20%, rgba(35,213,171,.18), transparent 60%),
+        radial-gradient(900px 500px at 50% 110%, rgba(124,92,255,.10), transparent 60%),
+        var(--bg);
+      line-height:1.5;
+    }
+    a{color:inherit; text-decoration:none}
+    .container{max-width:var(--max); margin:0 auto; padding:0 20px}
+    .nav{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter:saturate(140%) blur(10px);
+      background:rgba(7,11,20,.65);
+      border-bottom:1px solid var(--stroke);
+    }
+    .nav-inner{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:14px 0;
+      gap:16px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:10px;
+      font-weight:700; letter-spacing:.2px;
+    }
+    .logo{
+      width:36px; height:36px; border-radius:12px;
+      background:linear-gradient(135deg, var(--brand), var(--brand2));
+      box-shadow:0 10px 30px rgba(124,92,255,.25);
+    }
+    .nav-links{display:flex; gap:18px; align-items:center; color:var(--muted); font-weight:500}
+    .nav-links a{padding:8px 10px; border-radius:12px}
+    .nav-links a:hover{background:rgba(255,255,255,.04); color:var(--text)}
+    .nav-cta{display:flex; gap:10px; align-items:center}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      gap:10px;
+      padding:12px 16px;
+      border-radius:14px;
+      border:1px solid var(--stroke);
+      background:rgba(255,255,255,.04);
+      color:var(--text);
+      font-weight:600;
+      cursor:pointer;
+      transition:transform .12s ease, background .12s ease, border-color .12s ease;
+      user-select:none;
+    }
+    .btn:hover{transform:translateY(-1px); background:rgba(255,255,255,.06); border-color:rgba(255,255,255,.14)}
+    .btn.primary{
+      border-color:transparent;
+      background:linear-gradient(135deg, var(--brand), #9B7CFF 55%, var(--brand2));
+      color:#081018;
+      box-shadow:0 14px 44px rgba(124,92,255,.24);
+    }
+    .btn.primary:hover{transform:translateY(-1px) scale(1.01)}
+    .btn.small{padding:10px 12px; border-radius:12px; font-size:14px}
+    .hero{
+      padding:64px 0 26px;
+    }
+    .hero-grid{
+      display:grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap:22px;
+      align-items:stretch;
+    }
+    .kicker{
+      display:inline-flex; align-items:center; gap:10px;
+      padding:8px 12px;
+      border:1px solid var(--stroke);
+      border-radius:999px;
+      background:rgba(255,255,255,.03);
+      color:var(--muted);
+      font-weight:600;
+      width:fit-content;
+    }
+    .dot{
+      width:10px; height:10px; border-radius:50%;
+      background:linear-gradient(135deg,var(--brand2),var(--brand));
+      box-shadow:0 0 0 6px rgba(35,213,171,.12);
+    }
+    h1{
+      margin:14px 0 10px;
+      font-size: clamp(34px, 4.2vw, 56px);
+      line-height:1.06;
+      letter-spacing:-.8px;
+    }
+    .subtitle{
+      color:var(--muted);
+      font-size:18px;
+      max-width:60ch;
+      margin-bottom:18px;
+    }
+    .hero-actions{display:flex; gap:12px; flex-wrap:wrap; align-items:center}
+    .trust{
+      margin-top:16px;
+      display:flex; gap:10px; flex-wrap:wrap;
+      color:var(--muted);
+      font-size:14px;
+    }
+    .pill{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px solid var(--stroke);
+      background:rgba(255,255,255,.02);
+    }
+    .card{
+      border:1px solid var(--stroke);
+      background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
+      border-radius:var(--radius2);
+      box-shadow:var(--shadow);
+    }
+    .hero-card{
+      padding:18px;
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+      position:relative;
+      overflow:hidden;
+    }
+    .hero-card:before{
+      content:"";
+      position:absolute; inset:-2px;
+      background: radial-gradient(500px 300px at 20% 10%, rgba(124,92,255,.18), transparent 55%),
+                  radial-gradient(500px 300px at 90% 40%, rgba(35,213,171,.14), transparent 60%);
+      pointer-events:none;
+    }
+    .hero-card > *{position:relative}
+    .hero-card h3{margin:0; font-size:18px}
+    .hero-card p{margin:0; color:var(--muted); font-size:14px}
+    .checklist{display:grid; gap:10px; margin:4px 0 0; padding:0; list-style:none}
+    .check{
+      display:flex; gap:10px; align-items:flex-start;
+      padding:10px 12px;
+      border-radius:16px;
+      border:1px solid rgba(255,255,255,.07);
+      background:rgba(8,14,26,.35);
+    }
+    .icon{
+      width:24px; height:24px; border-radius:10px;
+      display:grid; place-items:center;
+      background:rgba(124,92,255,.14);
+      border:1px solid rgba(124,92,255,.24);
+      flex:0 0 auto;
+    }
+    .icon svg{width:14px; height:14px}
+    .section{padding:34px 0}
+    .section-head{
+      display:flex; align-items:flex-end; justify-content:space-between;
+      gap:16px; margin-bottom:16px
+    }
+    h2{
+      margin:0;
+      font-size: clamp(22px, 2.5vw, 32px);
+      letter-spacing:-.3px;
+    }
+    .lead{margin:0; color:var(--muted); max-width:70ch}
+    .grid{
+      display:grid;
+      gap:14px;
+      grid-template-columns: repeat(12, 1fr);
+    }
+    .col-4{grid-column: span 4}
+    .col-6{grid-column: span 6}
+    .col-12{grid-column: span 12}
+    .panel{
+      padding:18px;
+      border-radius:var(--radius);
+      border:1px solid var(--stroke);
+      background:rgba(255,255,255,.02);
+      box-shadow: 0 10px 30px rgba(0,0,0,.22);
+    }
+    .panel h3{margin:0 0 6px; font-size:16px}
+    .panel p{margin:0; color:var(--muted); font-size:14px}
+    .list{margin:10px 0 0; padding:0; list-style:none; display:grid; gap:8px}
+    .list li{display:flex; gap:10px; color:var(--text); font-size:14px}
+    .list li span{color:var(--muted)}
+    .tag{
+      display:inline-flex; align-items:center;
+      padding:6px 10px;
+      border-radius:999px;
+      border:1px solid var(--stroke);
+      background:rgba(255,255,255,.02);
+      color:var(--muted);
+      font-size:12px;
+      font-weight:600;
+    }
+    .timeline{
+      display:grid; gap:12px;
+    }
+    .step{
+      display:flex; gap:12px; align-items:flex-start;
+      padding:14px;
+      border-radius:18px;
+      border:1px solid rgba(255,255,255,.08);
+      background:rgba(255,255,255,.02);
+    }
+    .num{
+      width:34px; height:34px; border-radius:14px;
+      display:grid; place-items:center;
+      background:linear-gradient(135deg, rgba(124,92,255,.20), rgba(35,213,171,.16));
+      border:1px solid rgba(255,255,255,.10);
+      font-weight:800;
+      color:var(--text);
+      flex:0 0 auto;
+    }
+    .step h4{margin:0 0 4px; font-size:15px}
+    .step p{margin:0; color:var(--muted); font-size:14px}
+    .divider{
+      height:1px; background:var(--stroke);
+      margin:10px 0 0;
+    }
+    .cta{
+      padding:34px 0 56px;
+    }
+    .cta-card{
+      padding:22px;
+      border-radius:28px;
+      border:1px solid rgba(255,255,255,.10);
+      background:
+        radial-gradient(900px 480px at 20% 0%, rgba(124,92,255,.18), transparent 60%),
+        radial-gradient(900px 480px at 90% 10%, rgba(35,213,171,.12), transparent 55%),
+        rgba(255,255,255,.02);
+      box-shadow:var(--shadow);
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:18px;
+      align-items:start;
+    }
+    form{
+      display:grid; gap:10px;
+      padding:14px;
+      border-radius:20px;
+      border:1px solid rgba(255,255,255,.10);
+      background:rgba(7,11,20,.55);
+    }
+    .row{display:grid; gap:10px; grid-template-columns: 1fr 1fr}
+    label{font-size:12px; color:var(--muted); font-weight:600}
+    input, select, textarea{
+      width:100%;
+      padding:12px 12px;
+      border-radius:14px;
+      border:1px solid rgba(255,255,255,.10);
+      background:rgba(255,255,255,.03);
+      color:var(--text);
+      outline:none;
+      font-family:inherit;
+    }
+    input:focus, select:focus, textarea:focus{border-color:rgba(124,92,255,.45); box-shadow:0 0 0 4px rgba(124,92,255,.12)}
+    textarea{min-height:90px; resize:vertical}
+    .hint{color:var(--muted); font-size:12px; margin:0}
+    footer{
+      padding:24px 0 32px;
+      color:var(--muted);
+      border-top:1px solid var(--stroke);
+    }
+    .footer-grid{display:flex; justify-content:space-between; align-items:center; gap:14px; flex-wrap:wrap}
+    .footer-links{display:flex; gap:14px; flex-wrap:wrap}
+    .footer-links a:hover{color:var(--text)}
+    .sr{position:absolute; left:-9999px}
+    /* Responsive */
+    @media (max-width: 980px){
+      .hero-grid{grid-template-columns:1fr}
+      .cta-card{grid-template-columns:1fr}
+      .nav-links{display:none}
+    }
+    @media (max-width: 760px){
+      .col-4{grid-column: span 12}
+      .col-6{grid-column: span 12}
+      .row{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+
+<body>
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#inicio" aria-label="Ruiloba - Inicio">
+        <span class="logo" aria-hidden="true"></span>
+        <span>Ruiloba · Embajadores España</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación">
+        <a href="#objetivo">Objetivo</a>
+        <a href="#concepto">Concepto</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#dinamica">Dinámica</a>
+        <a href="#plataforma">Plataforma</a>
+      </nav>
+
+      <div class="nav-cta">
+        <button class="btn small" id="btnScrollInfo" type="button">Ver detalles</button>
+        <a class="btn primary small" href="#contacto">Quiero participar</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="inicio" class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <section>
+          <div class="kicker"><span class="dot" aria-hidden="true"></span> PROGRAMA DE EMBAJADORES RUILOBA – ESPAÑA</div>
+          <h1>Invertir cobra sentido cuando formas parte de una comunidad que comparte tus valores y visión.</h1>
+          <p class="subtitle">
+            Un programa diseñado para impulsar la adopción del proyecto en España a través de la confianza: clientes reales,
+            microcomunidades por ciudad y un proceso claro donde el embajador <strong>no vende</strong>.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn primary" href="#contacto">Solicitar invitación</a>
+            <a class="btn" href="#dinamica">Cómo funciona</a>
+            <span class="tag" title="Rol del embajador">Embajador ≠ vendedor</span>
+          </div>
+
+          <div class="trust" aria-label="Puntos clave">
+            <span class="pill">🤝 Basado en confianza</span>
+            <span class="pill">📉 Reduce CAC</span>
+            <span class="pill">⚡ Acelera cierres</span>
+            <span class="pill">🌍 Expansión orgánica</span>
+          </div>
+        </section>
+
+        <aside class="card hero-card" aria-label="Lo que ya existe">
+          <h3>Lo que ya existe</h3>
+          <p>Ruiloba ya cuenta con una base sólida de clientes españoles activos.</p>
+
+          <ul class="checklist">
+            <li class="check">
+              <span class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <strong>Ya compraron</strong><br/>
+                <span style="color:var(--muted); font-size:13px;">Conocen el proceso y el valor del proyecto.</span>
+              </div>
+            </li>
+            <li class="check">
+              <span class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z" stroke="currentColor" stroke-width="2"/><path d="M23 21v-2a4 4 0 0 0-3-3.87" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M16 3.13a4 4 0 0 1 0 7.75" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </span>
+              <div>
+                <strong>Participan en WhatsApp</strong><br/>
+                <span style="color:var(--muted); font-size:13px;">Intercambian experiencias reales entre clientes.</span>
+              </div>
+            </li>
+            <li class="check">
+              <span class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 20h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <strong>Confían más en personas</strong><br/>
+                <span style="color:var(--muted); font-size:13px;">Preferencia por recomendación vs. publicidad.</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="divider"></div>
+          <p style="margin-top:10px; color:var(--muted); font-size:13px;">
+            El programa formaliza esa confianza para crear crecimiento sostenible.
+          </p>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- OBJETIVO -->
+  <section id="objetivo" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Objetivo del programa</h2>
+          <p class="lead">
+            Incrementar la absorción del proyecto en España apalancándonos del círculo cálido de clientes actuales,
+            reduciendo CAC y elevando la tasa de cierre.
+          </p>
+        </div>
+        <span class="tag">Estrategia de comunidad</span>
+      </div>
+
+      <div class="grid">
+        <div class="panel col-6">
+          <h3>Objetivo principal</h3>
+          <p>
+            Crecer en España con base en confianza y experiencia real, sin depender de publicidad como canal principal.
+          </p>
+          <ul class="list">
+            <li>📉 <strong>Reducir CAC</strong> <span>mediante referidos de alta confianza.</span></li>
+            <li>✅ <strong>Mejorar cierres</strong> <span>con candidatos mejor calificados.</span></li>
+            <li>🔁 <strong>Disminuir fricción</strong> <span>al resolver dudas con testimonios reales.</span></li>
+          </ul>
+        </div>
+
+        <div class="panel col-6">
+          <h3>Objetivos secundarios</h3>
+          <p>Construir una red escalable y ordenada.</p>
+          <ul class="list">
+            <li>🧩 <strong>Convertir clientes en embajadores</strong> <span>sin comisiones tradicionales.</span></li>
+            <li>🏙️ <strong>Microcomunidades por ciudad</strong> <span>para cercanía y seguimiento.</span></li>
+            <li>⭐ <strong>Identificar líderes regionales</strong> <span>y formalizar roles.</span></li>
+            <li>🏛️ <strong>Evolucionar a Embajadas</strong> <span>oficinas de representación discreta.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONCEPTO -->
+  <section id="concepto" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>¿Qué es un Embajador Ruiloba?</h2>
+          <p class="lead">
+            Un cliente que ya confía en el proyecto. No vende: comparte su experiencia y conecta a su círculo con el equipo oficial.
+          </p>
+        </div>
+        <span class="tag">Mensaje alineado</span>
+      </div>
+
+      <div class="grid">
+        <div class="panel col-6">
+          <h3>Lo que SÍ hace</h3>
+          <ul class="list">
+            <li>🤝 <strong>Comparte su experiencia</strong> <span>de forma honesta y cercana.</span></li>
+            <li>👥 <strong>Invita a su círculo cálido</strong> <span>sin presión comercial.</span></li>
+            <li>📞 <strong>Presenta al candidato</strong> <span>con el equipo de Ruiloba México.</span></li>
+          </ul>
+        </div>
+        <div class="panel col-6">
+          <h3>Lo que NO hace</h3>
+          <ul class="list">
+            <li>🚫 <strong>No cotiza</strong> <span>ni entrega pricing.</span></li>
+            <li>🚫 <strong>No negocia</strong> <span>condiciones.</span></li>
+            <li>🚫 <strong>No cierra</strong> <span>ventas.</span></li>
+            <li>🚫 <strong>No maneja dinero</strong> <span>ni contratos.</span></li>
+          </ul>
+        </div>
+
+        <div class="panel col-12">
+          <h3>Mensaje sugerido</h3>
+          <p style="margin:0; color:var(--text); font-size:15px;">
+            “Yo ya invertí. Si te interesa, te presento al equipo que me acompañó.”
+          </p>
+          <p class="hint" style="margin-top:8px;">
+            Refuerza confianza, reduce fricción y mantiene el tono humano (sin venta agresiva).
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFICIOS -->
+  <section id="beneficios" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Beneficios para embajadores</h2>
+          <p class="lead">
+            Beneficios patrimoniales (no comisiones tradicionales). El beneficio refuerza su inversión, no los convierte en vendedores.
+          </p>
+        </div>
+        <span class="tag">Patrimonio & experiencia</span>
+      </div>
+
+      <div class="grid">
+        <div class="panel col-4">
+          <h3>Descuento directo</h3>
+          <p>Aplicado sobre el saldo de su Lote.</p>
+        </div>
+        <div class="panel col-4">
+          <h3>Lock de precio</h3>
+          <p>Bloqueo de precio en futuras etapas (Etapa 3).</p>
+        </div>
+        <div class="panel col-4">
+          <h3>Acceso anticipado</h3>
+          <p>Prioridad para nuevas fases (Etapa 3).</p>
+        </div>
+
+        <div class="panel col-4">
+          <h3>Upgrades</h3>
+          <p>Amenidades o beneficios (ej. mantenimiento Casa Club).</p>
+        </div>
+        <div class="panel col-4">
+          <h3>Eventos privados</h3>
+          <p>Invitaciones a experiencias y visitas VIP.</p>
+        </div>
+        <div class="panel col-4">
+          <h3>Escalamiento por resultados</h3>
+          <p>Si hay resultados → se habilitan niveles superiores.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DINÁMICA -->
+  <section id="dinamica" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Dinámica de activación</h2>
+          <p class="lead">Un proceso simple, ordenado y escalable.</p>
+        </div>
+        <span class="tag">Fase 1: Webinar privado</span>
+      </div>
+
+      <div class="grid">
+        <div class="panel col-6">
+          <h3>Fase 1 — Reunión virtual de presentación</h3>
+          <p>Webinar privado (solo clientes seleccionados).</p>
+          <div class="divider"></div>
+          <div class="timeline" style="margin-top:12px">
+            <div class="step">
+              <div class="num">1</div>
+              <div>
+                <h4>Cliente entra como Embajador</h4>
+                <p>Acceso a lineamientos, tono y materiales.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <div>
+                <h4>Capacitación breve</h4>
+                <p>Cómo compartir su experiencia sin vender.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <div>
+                <h4>Invitaciones a círculo cálido</h4>
+                <p>Reuniones privadas (casa / restaurante / Zoom).</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="num">4</div>
+              <div>
+                <h4>Ruiloba presenta y cierra</h4>
+                <p>Todo el proceso comercial lo realiza Ruiloba México.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="num">5</div>
+              <div>
+                <h4>Asignación de beneficios</h4>
+                <p>Validación y aplicación según resultados.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel col-6">
+          <h3>¿Quién será el contacto en México?</h3>
+          <p><strong>Gerente del Programa de Embajadores Ruiloba</strong> (figura clave).</p>
+          <ul class="list">
+            <li>🎯 <strong>Único punto de contacto</strong> <span>para embajadores.</span></li>
+            <li>🗓️ <strong>Coordinación de eventos</strong> <span>y agendas.</span></li>
+            <li>🛟 <strong>Soporte</strong> <span>materiales, FAQs, acompañamiento.</span></li>
+            <li>✅ <strong>Validación de beneficios</strong> <span>y seguimiento del proceso.</span></li>
+          </ul>
+
+          <div class="divider"></div>
+
+          <h3 style="margin-top:14px;">Encuentros Ruiloba (formato recomendado)</h3>
+          <p>5 a 10 personas · 45–60 min · ambiente relajado.</p>
+          <ul class="list">
+            <li>👋 <strong>Bienvenida del embajador</strong> <span>y contexto.</span></li>
+            <li>🧩 <strong>Historia personal (5 min)</strong> <span>por qué invirtió.</span></li>
+            <li>🏗️ <strong>Presentación Ruiloba (20–25 min)</strong> <span>concepto y propuesta de inversión.</span></li>
+            <li>❓ <strong>Q&A</strong> <span>resolución de dudas.</span></li>
+            <li>➡️ <strong>CTA suave</strong> <span>asesoría personalizada con el equipo.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESCALADO -->
+  <section id="escalado" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Escalado: de Embajador a Embajada</h2>
+          <p class="lead">Cuando hay resultados y liderazgo, el programa evoluciona a representación regional.</p>
+        </div>
+        <span class="tag">Madrid · Barcelona · Valencia · Bilbao</span>
+      </div>
+
+      <div class="grid">
+        <div class="panel col-6">
+          <h3>Criterio de evolución</h3>
+          <p>Un embajador puede convertirse en <strong>Embajador Regional</strong> cuando:</p>
+          <ul class="list">
+            <li>📈 <strong>Genera X ventas</strong> <span>(ej. 3–5).</span></li>
+            <li>⭐ <strong>Demuestra liderazgo</strong> <span>y capacidad de convocatoria.</span></li>
+            <li>🧠 <strong>Tiene red activa</strong> <span>en su ciudad/región.</span></li>
+          </ul>
+        </div>
+
+        <div class="panel col-6">
+          <h3>¿Qué es una Embajada Ruiloba?</h3>
+          <p>Una <strong>oficina de representación</strong>, no inmobiliaria.</p>
+          <ul class="list">
+            <li>🏛️ <strong>Punto de confianza</strong> <span>para reuniones privadas.</span></li>
+            <li>🪶 <strong>Branding discreto</strong> <span>y enfoque comunidad.</span></li>
+            <li>🔒 <strong>Cierre centralizado</strong> <span>todo el proceso comercial sigue en México.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLATAFORMA -->
+  <section id="plataforma" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Plataforma de capacitación (subdominio)</h2>
+          <p class="lead">
+            Un mini campus online para profesionalizar el programa y evitar errores de comunicación.
+          </p>
+        </div>
+        <span class="tag">embajadores.ruiloba.com</span>
+      </div>
+
+      <div class="grid">
+        <div class="panel col-6">
+          <h3>Acceso por embajador</h3>
+          <ul class="list">
+            <li>🔐 <strong>Usuario y contraseña</strong> <span>por invitación.</span></li>
+            <li>🎓 <strong>Ruta de aprendizaje</strong> <span>corta y práctica.</span></li>
+            <li>📦 <strong>Material descargable</strong> <span>brochures, videos, testimonios, guías.</span></li>
+          </ul>
+        </div>
+        <div class="panel col-6">
+          <h3>Contenido del curso</h3>
+          <ul class="list">
+            <li>🧭 <strong>Filosofía Ruiloba</strong> <span>valores y visión.</span></li>
+            <li>🗣️ <strong>Cómo contar tu experiencia</strong> <span>sin prometer ni vender.</span></li>
+            <li>👥 <strong>Cómo invitar</strong> <span>de forma natural.</span></li>
+            <li>🎯 <strong>Perfil del inversor ideal</strong> <span>para calificar mejor.</span></li>
+            <li>🧩 <strong>Cómo organizar reuniones</strong> <span>formato sugerido.</span></li>
+            <li>❓ <strong>FAQs</strong> <span>objeciones y respuestas.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POR QUÉ FUNCIONA -->
+  <section id="porque" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Por qué esta estrategia funciona</h2>
+          <p class="lead">Crecimiento orgánico con base en comunidad y credibilidad.</p>
+        </div>
+        <span class="tag">Confianza → Conversión</span>
+      </div>
+
+      <div class="grid">
+        <div class="panel col-4"><h3>Se basa en confianza</h3><p>Recomendación de alguien que ya invirtió.</p></div>
+        <div class="panel col-4"><h3>Reduce fricción</h3><p>Dudas resueltas con historias reales y cercanas.</p></div>
+        <div class="panel col-4"><h3>Acelera cierres</h3><p>Mejor calificación y mayor intención.</p></div>
+        <div class="panel col-4"><h3>Fortalece marca</h3><p>Consistencia en mensajes y experiencia.</p></div>
+        <div class="panel col-4"><h3>Convierte clientes en comunidad</h3><p>Relación a largo plazo, no transacción.</p></div>
+        <div class="panel col-4"><h3>Expansión orgánica</h3><p>Microcomunidades → líderes → embajadas.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACTO -->
+  <section id="contacto" class="cta">
+    <div class="container">
+      <div class="cta-card">
+        <div>
+          <h2>¿Quieres formar parte del programa?</h2>
+          <p class="lead">
+            Completa este formulario para solicitar invitación. El equipo revisará tu perfil y te compartirá los siguientes pasos.
+          </p>
+          <div class="divider"></div>
+          <p class="hint" style="margin-top:12px;">
+            Nota: este formulario es demostrativo. Conecta este endpoint a tu CRM / email / WhatsApp Business / HubSpot.
+          </p>
+        </div>
+
+        <form id="leadForm" novalidate>
+          <div class="row">
+            <div>
+              <label for="nombre">Nombre</label>
+              <input id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="name" required />
+            </div>
+            <div>
+              <label for="ciudad">Ciudad</label>
+              <input id="ciudad" name="ciudad" placeholder="Madrid, Barcelona..." autocomplete="address-level2" required />
+            </div>
+          </div>
+
+          <div class="row">
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="tu@correo.com" autocomplete="email" required />
+            </div>
+            <div>
+              <label for="telefono">Teléfono</label>
+              <input id="telefono" name="telefono" placeholder="+34 ..." autocomplete="tel" />
+            </div>
+          </div>
+
+          <div class="row">
+            <div>
+              <label for="relacion">¿Ya eres cliente?</label>
+              <select id="relacion" name="relacion" required>
+                <option value="" selected disabled>Selecciona una opción</option>
+                <option>Sí, ya invertí</option>
+                <option>Estoy en proceso</option>
+                <option>No, quiero información</option>
+              </select>
+            </div>
+            <div>
+              <label for="formato">Preferencia de encuentro</label>
+              <select id="formato" name="formato">
+                <option>Reunión privada</option>
+                <option>Presentación en casa/restaurante</option>
+                <option>Zoom</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="mensaje">Mensaje (opcional)</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos brevemente por qué te interesa ser embajador o tu disponibilidad."></textarea>
+          </div>
+
+          <button class="btn primary" type="submit">Enviar solicitud</button>
+          <p class="hint" id="formHint" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-grid">
+      <div style="display:flex; align-items:center; gap:10px">
+        <span class="logo" aria-hidden="true" style="width:28px;height:28px;border-radius:10px"></span>
+        <div>
+          <div style="font-weight:700; color:var(--text)">Ruiloba · Programa de Embajadores</div>
+          <div style="font-size:12px">España · Comunidad · Confianza</div>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#objetivo">Objetivo</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#dinamica">Dinámica</a>
+        <a href="#plataforma">Plataforma</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scroll helpers
+    document.getElementById('btnScrollInfo')?.addEventListener('click', () => {
+      document.querySelector('#objetivo')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+
+    // Demo form handler (replace with real API/CRM)
+    const form = document.getElementById('leadForm');
+    const hint = document.getElementById('formHint');
+
+    function isValidEmail(email){
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    }
+
+    form?.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const data = Object.fromEntries(new FormData(form).entries());
+      const required = ['nombre','ciudad','email','relacion'];
+
+      for (const key of required){
+        if (!data[key] || String(data[key]).trim() === ''){
+          hint.textContent = 'Por favor completa los campos obligatorios.';
+          return;
+        }
+      }
+      if (!isValidEmail(String(data.email))){
+        hint.textContent = 'Por favor ingresa un email válido.';
+        return;
+      }
+
+      // Simulación de envío
+      console.log('Lead:', data);
+      hint.textContent = 'Solicitud enviada. En breve el equipo se pondrá en contacto contigo.';
+      form.reset();
+    });
+  </script>
+</body>
+</html>
